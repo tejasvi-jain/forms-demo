@@ -1,6 +1,7 @@
 mountpoints:
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
@@ -11,3 +12,6 @@ mountpoints:
 =======
 /: https://adobe.sharepoint.com/:f:/r/sites/forms-demo2/Shared%20Documents/wefinance1
 >>>>>>> 5ac426d (Update fstab.yaml)
+=======
+/: https://adobe.sharepoint.com/:f:/r/sites/forms-demo2/Shared%20Documents/wefinance1?csf=1&web=1&e=loBWRZ
+>>>>>>> 124448c (Modify mountpoint URL in fstab.yaml)
